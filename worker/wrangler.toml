@@ -1,0 +1,7 @@
+name = "forma-leads-worker"
+main = "src/index.js"
+compatibility_date = "2026-12-22"
+
+[vars]
+# Use the exact production origin. Add www only if the site will be served there too.
+ALLOWED_ORIGIN = "https://tairvaleevfreelance.ru"

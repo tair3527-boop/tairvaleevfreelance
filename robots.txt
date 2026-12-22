@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tairvaleevfreelance.ru/sitemap.xml
