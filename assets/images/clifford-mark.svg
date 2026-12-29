@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Clifford mark</title><desc id="desc">An orbital C-shaped emblem for Clifford local intelligence.</desc>
+<defs>
+  <linearGradient id="metal" x1=".12" y1=".08" x2=".88" y2=".92"><stop stop-color="#f3dfe6"/><stop offset=".38" stop-color="#c77d94"/><stop offset="1" stop-color="#6c2039"/></linearGradient>
+  <radialGradient id="core" cx="32%" cy="26%"><stop stop-color="#f2dce4"/><stop offset=".32" stop-color="#b64d6c"/><stop offset="1" stop-color="#2a0d19"/></radialGradient>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<ellipse cx="128" cy="128" rx="103" ry="55" fill="none" stroke="#b94a68" stroke-opacity=".5" stroke-width="2" transform="rotate(-34 128 128)"/>
+<ellipse cx="128" cy="128" rx="84" ry="112" fill="none" stroke="#e1a2b3" stroke-opacity=".42" stroke-width="1.7" transform="rotate(39 128 128)"/>
+<circle cx="128" cy="128" r="58" fill="#b52f55" opacity=".22" filter="url(#glow)"/>
+<path d="M174 75a69 69 0 1 0 0 106" fill="none" stroke="url(#metal)" stroke-width="19" stroke-linecap="round"/>
+<circle cx="128" cy="128" r="20" fill="url(#core)" stroke="#e3a8b8" stroke-opacity=".8" stroke-width="1.4"/>
+<circle cx="207" cy="77" r="7" fill="#e7b5c2" stroke="#5d1b31" stroke-width="3"/>
+<circle cx="47" cy="180" r="5" fill="#b84b68"/>
+</svg>
